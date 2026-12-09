@@ -4,13 +4,49 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mon approche de l&#x27;IA · Manon Czermak Hus</title>
-<meta name="description" content="Portfolio de Manon Czermak Hus : marketing, communication, expérience client et gestion de projet.">
+<meta name="description" content="Des exemples concrets d'automatisation, d'outils construits sur mesure et de données exploitées : ce que je fais réellement faire à l'IA dans mes missions.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:title" content="Mon approche de l&#x27;IA · Manon Czermak Hus">
-<meta property="og:description" content="Portfolio de Manon Czermak Hus : marketing, communication, expérience client et gestion de projet.">
+<meta property="og:description" content="Des exemples concrets d'automatisation, d'outils construits sur mesure et de données exploitées : ce que je fais réellement faire à l'IA dans mes missions.">
 <link rel="icon" type="image/png" href="assets/img/favicon-48.png">
 <link rel="apple-touch-icon" href="assets/img/favicon-180.png">
 <link rel="stylesheet" href="assets/css/style.css">
+<style>
+.ia-filtres{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 18px}
+.ia-filtres button{font:inherit;font-size:14px;cursor:pointer;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 15px;color:var(--ink-2);transition:.15s}
+.ia-filtres button:hover{border-color:var(--accent)}
+.ia-filtres button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.ia-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.ia-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.ia-card[hidden]{display:none}
+.ia-card summary{cursor:pointer;list-style:none;padding:20px 22px;display:flex;gap:14px;align-items:flex-start}
+.ia-card summary::-webkit-details-marker{display:none}
+.ia-card summary:hover{background:var(--accent-bg)}
+.ia-card .ic{flex:0 0 38px;height:38px;border-radius:10px;background:var(--accent-bg);display:grid;place-items:center}
+.ia-card .ic svg{width:20px;height:20px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ia-card h3{font-family:Manrope;font-size:17px;margin:0 0 3px;line-height:1.3}
+.ia-card .sub{font-size:14px;color:var(--ink-3);margin:0}
+.ia-card .plus{margin-left:auto;flex:0 0 auto;color:var(--accent);font-size:20px;line-height:1;transition:.2s}
+.ia-card[open] .plus{transform:rotate(45deg)}
+.ia-card .corps{padding:0 22px 22px;font-size:15px;color:var(--ink-2)}
+.ia-card .corps p{margin:0 0 12px}
+.ia-card .corps p:last-child{margin-bottom:0}
+.ia-card .ex{background:var(--bg);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:12px 16px;margin:0 0 12px}
+.ia-card .ex b{display:block;font-family:Manrope;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:5px}
+.ia-card .voir{display:inline-block;font-size:14px;font-weight:600;color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor}
+.schema{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;overflow-x:auto}
+.schema svg{display:block;min-width:620px;width:100%;height:auto}
+.schema figcaption{font-size:14px;color:var(--ink-3);margin-top:12px}
+.duo-ia{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+.duo-ia>div{border-radius:var(--radius);padding:20px 22px}
+.duo-ia .av{background:var(--surface-2)}
+.duo-ia .ap{background:var(--sage-bg)}
+.duo-ia h3{font-family:Manrope;font-size:15px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 10px}
+.duo-ia .av h3{color:var(--ink-3)}
+.duo-ia .ap h3{color:var(--sage)}
+.duo-ia ul{margin:0;padding-left:18px;font-size:15px;color:var(--ink-2);display:flex;flex-direction:column;gap:7px}
+@media(max-width:700px){.duo-ia{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <header class="site-head"><div class="wrap">
@@ -22,43 +58,122 @@
 <section class="hero" style="padding-bottom:16px">
   <p class="eyebrow">Mon approche de l'IA</p>
   <h1>Je suis l'experte, l'IA est mon assistante</h1>
-</section>
-<section class="block">
-  <p class="lead" style="margin-bottom:18px">L'IA me fait gagner du temps sur l'opérationnel chronophage pour que je me concentre sur ce qui demande du jugement. Mais l'essentiel de ce que j'en tire n'est pas de la production de contenus&nbsp;: c'est de l'automatisation de tâches répétitives, des outils que je construis moi-même, et de la donnée que je vais chercher là où elle est.</p>
-  <p>Ce qui reste entièrement de mon ressort&nbsp;: le cadrage, le choix des angles, la vérification des faits, l'édition finale, et l'arbitrage de ce qu'on publie. L'IA accélère la production, elle ne décide pas de la stratégie et ne remplace pas l'expérience.</p>
+  <p class="lead">Je ne m'en sers pas seulement pour écrire plus vite. Je m'en sers pour automatiser ce qui se répète, construire des outils sur mesure et exploiter des données que je n'aurais pas eu le temps d'aller chercher. Six exemples, pris dans des missions réelles.</p>
 </section>
 
 <section class="block">
-  <h2>Automatiser ce qui se répète</h2>
-  <p>Une tâche programmée tourne tous les matins sans moi&nbsp;: elle interroge quatre sources d'annonces, applique des critères de contenu et des règles géographiques, écarte ce qui ne correspond pas, argumente ce qu'elle retient et écrit le résultat dans une base consultable. Je n'ouvre plus les sources une par une, je lis une liste triée.</p>
-  <p>Le même principe vaut pour l'identification d'interlocuteurs en prospection, ou pour la production d'un reporting mensuel. La règle que je me donne&nbsp;: j'automatise la collecte et la mise en forme, jamais la décision ni l'envoi.</p>
+  <div class="ia-filtres" role="group" aria-label="Filtrer les exemples">
+    <button type="button" data-f="tout" aria-pressed="true">Tout</button>
+    <button type="button" data-f="auto" aria-pressed="false">Automatisation</button>
+    <button type="button" data-f="outil" aria-pressed="false">Outils sur mesure</button>
+    <button type="button" data-f="data" aria-pressed="false">Données</button>
+    <button type="button" data-f="prod" aria-pressed="false">Production</button>
+  </div>
+
+  <div class="ia-grid">
+
+    <details class="ia-card" data-c="auto">
+      <summary><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6l2.1 2.1m0-12.8l-2.1 2.1m-8.6 8.6l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg></span><span><h3>Une veille qui tourne sans moi</h3><p class="sub">4 sources, 1 liste triée chaque matin</p></span><span class="plus">+</span></summary>
+      <div class="corps">
+        <div class="ex"><b>Le problème</b>Ouvrir 4 plateformes chaque matin, lire des dizaines d'annonces écrites pour être lues par tout le monde, et retrouver le soir celles qu'on avait repérées.</div>
+        <p>J'ai monté une tâche programmée qui interroge les 4 sources tous les matins, lit le contenu de chaque annonce et non son titre, applique mes critères métier et mes contraintes géographiques, écarte, argumente ce qu'elle retient et l'écrit dans une base consultable.</p>
+        <p>Je n'ouvre plus les sources une par une. Je lis une liste triée, avec pour chaque entrée la raison de sa présence et la réserve qui l'accompagne.</p>
+      </div>
+    </details>
+
+    <details class="ia-card" data-c="auto">
+      <summary><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M8 13h8M8 16.5h5"/></svg></span><span><h3>Un reporting mensuel qui se prépare seul</h3><p class="sub">De l'export brut à la présentation client</p></span><span class="plus">+</span></summary>
+      <div class="corps">
+        <div class="ex"><b>Le problème</b>Chaque mois, les mêmes exports, les mêmes calculs, la même mise en forme, pour des clients différents.</div>
+        <p>Les données de performance sont récupérées directement dans les plateformes, consolidées, comparées au mois précédent, puis mises en forme à la charte du client.</p>
+        <p>Ce qui reste à moi&nbsp;: l'interprétation, les recommandations, et la décision de ce qu'on garde, de ce qu'on arrête et de ce qu'on teste.</p>
+      </div>
+    </details>
+
+    <details class="ia-card" data-c="outil">
+      <summary><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="18.5" cy="17" r="2.5"/></svg></span><span><h3>Un espace de validation client</h3><p class="sub">À la place des allers-retours par messages</p></span><span class="plus">+</span></summary>
+      <div class="corps">
+        <div class="ex"><b>Le problème</b>Les contenus dans un PDF, les retours dans une messagerie, les corrections dans un troisième fil. Rien ne se retrouve.</div>
+        <p>J'ai construit pour un client un espace en ligne à adresse privée où il retrouve les contenus du mois, la proposition de campagne publicitaire et un champ de commentaire à côté de chaque élément. Il valide ou demande une reprise au même endroit.</p>
+        <p>Les retours arrivent là où sont les contenus, et l'historique reste consultable.</p>
+      </div>
+    </details>
+
+    <details class="ia-card" data-c="outil">
+      <summary><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></span><span><h3>L'IA branchée sur les outils, pas à côté</h3><p class="sub">Back-office, régie publicitaire, emailing, analytics</p></span><span class="plus">+</span></summary>
+      <div class="corps">
+        <div class="ex"><b>Le problème</b>Demander un texte, le relire, le copier, le coller dans l'outil, vérifier. Quatre gestes pour une modification.</div>
+        <p>Je connecte l'IA directement aux outils de mes clients&nbsp;: le back-office du site, le compte publicitaire, la plateforme d'emailing, l'outil de planification sociale, le compte analytics.</p>
+        <p>Je ne demande plus un texte à reporter ensuite, je demande une vérification ou une modification, et je la contrôle. Les accès sont ouverts par moi, documentés, et refermés à la fin de la mission.</p>
+      </div>
+    </details>
+
+    <details class="ia-card" data-c="data">
+      <summary><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 19V9m5 10V5m5 14v-7m5 7V8"/></svg></span><span><h3>Deux outils, deux chiffres, une explication</h3><p class="sub">21 achats d'un côté, 3 de l'autre</p></span><span class="plus">+</span></summary>
+      <div class="corps">
+        <div class="ex"><b>Le problème</b>La régie publicitaire comptait 21 achats, la boutique en comptait 3. Impossible de livrer un bilan sans trancher.</div>
+        <p>Les deux calculs étaient justes&nbsp;: l'un mesure l'influence de la publicité sur une fenêtre d'attribution, l'autre le dernier chemin emprunté avant l'achat. J'ai posé la différence noir sur blanc dans le bilan, avec le modèle d'attribution retenu, au lieu de choisir le chiffre le plus flatteur.</p>
+        <p><a class="voir" href="cas/acquisition-meta-sokarn.html">Voir le cas complet</a></p>
+      </div>
+    </details>
+
+    <details class="ia-card" data-c="prod">
+      <summary><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="M16 10.5l5-3v9l-5-3z"/></svg></span><span><h3>Produire une scène que je ne peux pas tourner</h3><p class="sub">Génération, puis bruitage et montage à la main</p></span><span class="plus">+</span></summary>
+      <div class="corps">
+        <div class="ex"><b>Le problème</b>Une séquence demande une personne à l'image, et je ne peux pas y figurer.</div>
+        <p>Je génère la séquence, puis je fais les bruitages et le montage moi-même, parce que c'est là que se joue la crédibilité du plan.</p>
+        <p>L'IA comble une contrainte de production. Elle ne remplace pas un tournage réel quand il est possible, et la majorité de mes visuels et de mes vidéos sont filmés chez moi, à partir des produits.</p>
+      </div>
+    </details>
+
+  </div>
 </section>
 
 <section class="block">
-  <h2>Brancher l'IA sur les outils, pas à côté</h2>
-  <p>Je connecte l'IA directement aux outils de mes clients plutôt que de faire des allers-retours de copier-coller. Concrètement, cela veut dire un accès au back-office d'un site WordPress, à un compte publicitaire, à une plateforme d'emailing, à un outil de planification sociale ou à un compte Analytics.</p>
-  <p>La différence est réelle&nbsp;: je ne demande plus un texte que je reporterai ensuite, je demande une vérification ou une modification, et je la contrôle. Les accès sont ouverts par moi, documentés, et refermés quand la mission s'arrête.</p>
+  <h2>Comment tourne la veille automatisée</h2>
+  <figure class="schema">
+    <svg viewBox="0 0 660 230" role="img" aria-label="Schéma : quatre sources alimentent un tri automatique, qui écrit dans une base, dont je lis une liste triée chaque matin.">
+      <g font-family="Manrope, sans-serif" font-size="13">
+        <g fill="var(--surface-2)" stroke="var(--line)">
+          <rect x="4" y="12" width="118" height="34" rx="9"/><rect x="4" y="60" width="118" height="34" rx="9"/><rect x="4" y="108" width="118" height="34" rx="9"/><rect x="4" y="156" width="118" height="34" rx="9"/>
+        </g>
+        <g fill="var(--ink-2)" text-anchor="middle">
+          <text x="63" y="34">Source 1</text><text x="63" y="82">Source 2</text><text x="63" y="130">Source 3</text><text x="63" y="178">Source 4</text>
+        </g>
+        <g stroke="var(--line)" stroke-width="1.5" fill="none">
+          <path d="M122 29h40q14 0 14 14v44"/><path d="M122 77h54"/><path d="M122 125h54"/><path d="M122 173h40q14 0 14-14v-44"/>
+        </g>
+        <rect x="186" y="66" width="128" height="68" rx="12" fill="var(--accent-bg)" stroke="var(--accent)"/>
+        <text x="250" y="94" text-anchor="middle" font-size="13" font-weight="700" fill="var(--accent)">Tri sur le contenu</text>
+        <text x="250" y="114" text-anchor="middle" font-size="12" fill="var(--accent)">critères et contraintes</text>
+        <path d="M314 100h44" stroke="var(--line)" stroke-width="1.5" fill="none"/>
+        <path d="M352 95l10 5-10 5z" fill="var(--line)"/>
+        <rect x="368" y="66" width="118" height="68" rx="12" fill="var(--surface-2)" stroke="var(--line)"/>
+        <text x="427" y="94" text-anchor="middle" fill="var(--ink-2)" font-weight="700">Base</text>
+        <text x="427" y="114" text-anchor="middle" font-size="12" fill="var(--ink-3)">argumentée et datée</text>
+        <path d="M486 100h44" stroke="var(--line)" stroke-width="1.5" fill="none"/>
+        <path d="M524 95l10 5-10 5z" fill="var(--line)"/>
+        <rect x="540" y="60" width="116" height="80" rx="12" fill="var(--sage-bg)" stroke="var(--sage)"/>
+        <text x="598" y="90" text-anchor="middle" font-weight="700" fill="var(--sage)">Moi</text>
+        <text x="598" y="110" text-anchor="middle" font-size="12" fill="var(--sage)">je lis, j'arbitre,</text>
+        <text x="598" y="126" text-anchor="middle" font-size="12" fill="var(--sage)">je décide</text>
+        <text x="330" y="218" text-anchor="middle" font-size="12" fill="var(--ink-3)">Tous les matins, sans intervention de ma part jusqu'à la dernière étape.</text>
+      </g>
+    </svg>
+    <figcaption>Le même principe sert à l'identification d'interlocuteurs en prospection ou à la collecte des données de performance d'un mois.</figcaption>
+  </figure>
 </section>
 
 <section class="block">
-  <h2>Construire des outils plutôt que des documents</h2>
-  <p>Quand un client doit valider des contenus, je ne lui envoie plus un PDF suivi de messages épars. J'ai construit pour l'un d'eux un espace de validation en ligne, à adresse privée, où il retrouve les contenus du mois, la proposition de campagne publicitaire, et un champ de commentaire à côté de chaque élément. Les retours arrivent au même endroit que les contenus, et rien ne se perd.</p>
-  <p>Je construis de la même façon des tableaux de bord qui se mettent à jour, plutôt que des tableurs qu'il faut refaire chaque mois.</p>
+  <h2>Ce que ça change concrètement</h2>
+  <div class="duo-ia">
+    <div class="av"><h3>Avant</h3><ul><li>Je collecte, je mets en forme, puis j'analyse s'il reste du temps.</li><li>Les retours clients se perdent entre trois canaux.</li><li>Un chiffre qui ne colle pas reste un chiffre qui ne colle pas.</li><li>Une idée de format attend d'avoir le temps d'être testée.</li></ul></div>
+    <div class="ap"><h3>Maintenant</h3><ul><li>La collecte et la mise en forme sont automatiques, le temps passe dans l'analyse.</li><li>Les validations arrivent là où sont les contenus.</li><li>Un écart entre deux outils se creuse et s'explique dans le bilan.</li><li>Un format se teste dans la journée.</li></ul></div>
+  </div>
 </section>
 
 <section class="block">
-  <h2>Creuser la donnée, pas la produire</h2>
-  <p>C'est l'usage où l'IA m'apporte le plus et où je la surveille le plus. Je m'en sers pour confronter deux sources qui ne disent pas la même chose, pour aller chercher des repères de marché avec leurs sources, et pour vérifier qu'une mesure fonctionne vraiment.</p>
-  <p>Un exemple&nbsp;: sur une campagne publicitaire, l'outil publicitaire comptait 21 achats et la boutique en comptait 3. Les deux calculs étaient justes, ils ne mesuraient simplement pas la même chose. C'est ce travail de lecture, et pas la génération d'un chiffre, qui a permis de livrer un bilan défendable.</p>
-</section>
-
-<section class="block">
-  <h2>Produire quand je ne peux pas filmer</h2>
-  <p>Je produis moi-même les visuels et les vidéos de mes clients. Quand une scène demande une personne à l'image et que je ne peux pas y figurer, je génère la séquence et je fais les bruitages et le montage à la main. L'IA comble une contrainte de production, elle ne remplace pas le tournage réel quand il est possible.</p>
-</section>
-
-<section class="block">
-  <h2>Un mois type</h2>
+  <h2>Qui décide quoi</h2>
   <div class="flow">
     <div class="step me">Brief et objectifs</div><div class="step ai">Proposition de plan éditorial</div><div class="step ai">Propositions de légendes et de visuels</div><div class="step me">Choix des angles, vérification et édition finale</div><div class="step ai">Analyse des résultats</div><div class="step me">Décision&nbsp;: garder, arrêter, tester</div>
   </div>
@@ -70,7 +185,7 @@
   <div class="short-list">
     <div class="short"><b>Aucun chiffre inventé</b><p>Un résultat que je publie est un résultat que j'ai mesuré, avec sa méthode et ses limites écrites à côté.</p></div>
     <div class="short"><b>Les sources se vérifient</b><p>Un repère de marché sans source identifiable ne sort pas de mon brouillon.</p></div>
-    <div class="short"><b>Rien de confidentiel</b><p>Les données clients couvertes par un engagement de confidentialité ne passent pas dans un outil, et mes cas publiés sont anonymisés.</p></div>
+    <div class="short"><b>Rien de confidentiel</b><p>Les données couvertes par un engagement de confidentialité ne passent pas dans un outil, et mes cas publiés sont anonymisés.</p></div>
     <div class="short"><b>La décision reste la mienne</b><p>L'IA propose, trie, calcule et exécute. Ce qu'on publie, ce qu'on arrête et ce qu'on recommande au client, c'est moi.</p></div>
   </div>
 </section>
@@ -78,7 +193,6 @@
 <section class="block">
   <div class="takeaway"><p>Ce qui change avec l'IA, ce n'est pas la vitesse à laquelle on écrit une légende. C'est le nombre de choses qu'on peut vérifier, relier et automatiser avant de décider.</p></div>
 </section>
-
 </div>
 </main>
 <footer class="site-foot" id="contact"><div class="wrap">
@@ -101,5 +215,22 @@
   <a href="mentions-legales.html">Mentions légales</a>
   <a href="politique-de-confidentialite.html">Politique de confidentialité</a>
 </div></footer>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.ia-filtres button');
+  var cards=document.querySelectorAll('.ia-card');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});
+      var f=b.dataset.f;
+      cards.forEach(function(c){
+        var ok=(f==='tout'||c.dataset.c===f);
+        c.hidden=!ok;
+        if(!ok){c.open=false;}
+      });
+    });
+  });
+})();
+</script>
 </body>
 </html>
