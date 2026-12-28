@@ -1,0 +1,3 @@
+# Sauvegardes locales, a ne jamais mettre en ligne
+*.avant-*
+*.tmp
